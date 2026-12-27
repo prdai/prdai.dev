@@ -8,6 +8,7 @@ theme = "devsheet"
   description = "builds ai systems, distributed systems, infrastructure, and security tooling - just a guy who ships."
   github = "https://github.com/prdai"
   linkedin = "https://linkedin.com/in/programmer-rd-ai"
+  kaggle = "https://www.kaggle.com/programmerrdai"
   email = "go2ranuga@gmail.com"
   syntaxHighlighting = true
   showProjects = true
