@@ -17,9 +17,7 @@ multi-agent billing workflows.
 
 on the research side, i work on [secure computing for gdpr consent](https://github.com/Secure-RADS/st-dp)
 with the university of newcastle and multilingual llm-bias benchmarks with a harvard hks-seas
-collaboration. there's also a [paper on skill extraction with agentic rag](https://arxiv.org/abs/2609.35806)
-and a [nitro enclaves attestation verifier](https://github.com/prdai/aws-nitro-attestation-verifier)
-written in go.
+collaboration. there's also a [paper on skill extraction with agentic rag](https://arxiv.org/abs/2609.35806).
 
 also finishing a cs degree at westminster while contributing to open source and whatever
 interesting problem lands in front of me. already got one out the way —
