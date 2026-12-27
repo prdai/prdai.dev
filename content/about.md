@@ -24,8 +24,8 @@ interesting problem lands in front of me. already got one out the way —
 first class honours from kingston, if that means anything to you.
 
 i care about learning fast, building things that actually work, and solving problems that are
-slightly beyond what i currently know how to do. kaggle master, hackathon winner a couple times,
-2nd at the wso2 security hackathon, overall industry best paper at ieee icac 2026, ieee xtreme
+slightly beyond what i currently know how to do. kaggle master with 80k+ dataset downloads,
+hackathon winner a couple times, 2nd at the wso2 security hackathon, overall industry best paper at ieee icac 2026, ieee xtreme
 top 5% globally — not that i lead with any of that, but it's there.
 
 i write occasionally. mostly about the stuff i'm figuring out as i go.
