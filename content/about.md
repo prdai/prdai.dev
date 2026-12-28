@@ -19,8 +19,8 @@ i have a degree from kingston, and i'm finishing a cs degree at westminster.
 outside of work and classes, i contribute to open source, share datasets on kaggle and join the
 occasional hackathon.
 
-i write occasionally about what i'm figuring out. if you're working on something
-similar or just want to talk, [send me an email](mailto:go2ranuga@gmail.com).
+i [write occasionally](https://blog.prdai.dev) about what i'm figuring out. if you're working on
+something similar or just want to talk, [send me an email](mailto:go2ranuga@gmail.com).
 
 ---
 
