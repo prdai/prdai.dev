@@ -2,11 +2,13 @@
 title: "About"
 ---
 
-hey, i'm ranuga. i'm a software engineering intern at wso2, where i work on healthcare.
+hey, i'm ranuga. i'm a dev.
 
 i enjoy working on AI systems, distributed systems, infrastructure and security. lately that has
-mostly meant event-driven pipelines and multi-agent workflows. before wso2, i worked on production
-AI services at sentiva and altrium, including real-time voice interviews and multi-agent billing
+mostly meant event-driven pipelines and multi-agent workflows.
+
+at the moment i'm interning at wso2, working on healthcare. before that, i worked on production AI
+services at sentiva and altrium, including real-time voice interviews and multi-agent billing
 workflows.
 
 i also do some research. i'm working on
