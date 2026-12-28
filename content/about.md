@@ -10,8 +10,7 @@ most of my time goes into AI systems, distributed systems, infrastructure, secur
 technical rabbit hole looks interesting enough to pull apart — mostly event-driven pipelines,
 multi-agent workflows, and the kind of infra nobody notices until it breaks.
 
-right now i'm a software engineering intern at wso2, working on healthcare: a heart-failure
-monitoring system on fhir, clinical agents, and the platform work to run them safely. before that,
+right now i'm a software engineering intern at wso2, working on healthcare. before that,
 i worked on production AI services at sentiva and altrium, from real-time voice interviews to
 multi-agent billing workflows.
 
